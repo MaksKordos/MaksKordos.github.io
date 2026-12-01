@@ -1,1 +1,1 @@
-# MaksKordos.github.io
+this is for games and allat
